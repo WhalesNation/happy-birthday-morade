@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Morade ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="sky-bg">
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+  </div>
+  <div class="sparkles-layer" id="sparklesLayer"></div>
+
+  <!-- Background Music -->
+  <audio id="bgMusic" loop preload="metadata"></audio>
+  <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false">
+    <span class="music-bars" aria-hidden="true">
+      <i></i><i></i><i></i>
+    </span>
+    <span id="musicLabel">Play OST</span>
+  </button>
+
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="badge" id="heroBadge">EPISODE // DEC 29, 2026</div>
+      <h1>Happy Birthday, <span id="friendName">Morade</span>.</h1>
+      <p id="heroSubtitle">Another year, a brand-new arc, and skies as bright as you deserve.</p>
+      <a href="#letter" class="btn-primary" id="startEpisodeBtn">Start the Episode ↓</a>
+      <div class="scroll-hint">Tap anywhere for sparkles ✨</div>
+    </div>
+  </header>
+
+  <main>
+    <section id="letter">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="badge">ARC 01 // BIRTHDAY NOTE</div>
+          <h2>A Little Note For You</h2>
+        </div>
+        <article class="glass-card letter-card reveal" id="letterContent"></article>
+      </div>
+    </section>
+
+    <section id="heart-note">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="badge">ARC 02 // FOR YOUR HEART</div>
+          <h2>A Little Something for Your Heart ❤️</h2>
+        </div>
+        <article class="glass-card heart-note-card reveal" id="heartNoteContent" aria-label="For the days your heart misses home"></article>
+      </div>
+    </section>
+
+    <section id="memories">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="badge">ARC 03 // THROWBACKS</div>
+          <h2>Core Memories &amp; Clips</h2>
+          <p>Click any photo or video to view it up close.</p>
+        </div>
+
+        <div class="filters reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="photo">Photos</button>
+          <button class="filter-btn" data-filter="video">Videos</button>
+        </div>
+
+        <div class="gallery-grid reveal" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <section id="wish">
+      <div class="container">
+        <div class="wish-card glass-card reveal">
+          <div class="shooting-star" id="shootingStar"></div>
+          <div class="badge">FINAL SCENE // MAKE A WISH</div>
+          <h2>Seal Your Birthday Wish</h2>
+          <p>Close your eyes for a second, picture everything you want this new year to hold, and release your wish into the sky.</p>
+          <textarea id="wishInput" class="wish-textarea" placeholder="Type your birthday wish here..."></textarea>
+          <button class="btn-primary" id="sealWishBtn">Release Wish to the Sky ✨</button>
+          <div class="wish-status" id="wishStatus"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">Made with sky blue vibes for your special day ✨ - Obawale</div>
+  </footer>
+
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+      <div class="lightbox-media" id="lightboxMedia"></div>
+      <div class="lightbox-info">
+        <div class="memory-date" id="lightboxDate"></div>
+        <div class="memory-caption" id="lightboxCaption"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
